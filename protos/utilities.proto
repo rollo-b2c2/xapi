@@ -4,6 +4,7 @@ syntax = "proto3";
 import "google/protobuf/timestamp.proto";
 import "google/protobuf/wrappers.proto";
 
+package xapi.utilities;
 
 message ServerAcknowledgement{
 	enum ResponseCodesEnum{

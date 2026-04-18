@@ -1,10 +1,12 @@
 ﻿// Version : "2026.2.1"
+package xapi.order;
 
 syntax = "proto3";
 import "google/protobuf/wrappers.proto";
 import "google/protobuf/duration.proto";
 import "google/protobuf/timestamp.proto";
 import "utilities.proto";
+
 
 
 message SubmitSingleOrderRequest{
