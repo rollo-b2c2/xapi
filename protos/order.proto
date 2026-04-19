@@ -4,7 +4,10 @@ syntax = "proto3";
 import "google/protobuf/wrappers.proto";
 import "google/protobuf/duration.proto";
 import "google/protobuf/timestamp.proto";
+import "b2c2/codegen/rust_module.proto";
 import "utilities.proto";
+
+option (b2c2.codegen.rust_module) = "xapi_order";
 
 
 message SubmitSingleOrderRequest{

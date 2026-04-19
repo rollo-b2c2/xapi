@@ -4,7 +4,12 @@ syntax = "proto3";
 import "google/protobuf/wrappers.proto";
 import "google/protobuf/duration.proto";
 import "google/protobuf/timestamp.proto";
+import "google/protobuf/descriptor.proto";
+import "b2c2/codegen/rust_module.proto";
 import "utilities.proto";
+
+option (b2c2.codegen.rust_module) = "xapi_market_data";
+
 // User defined data types and enumerations
 message OptionTypes{
 	enum Options{

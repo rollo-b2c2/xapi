@@ -3,6 +3,10 @@
 syntax = "proto3";
 import "google/protobuf/timestamp.proto";
 import "google/protobuf/wrappers.proto";
+import "google/protobuf/descriptor.proto";
+import "b2c2/codegen/rust_module.proto";
+
+option (b2c2.codegen.rust_module) = "xapi_utilities";
 
 
 message ServerAcknowledgement{
